@@ -10,13 +10,14 @@ This repository holds **release builds only**. The source is not published here.
 |---|---|
 | macOS, Apple silicon (M1 or later) | `clippingpro-device-macos-arm64.zip` |
 
-The zip holds three programs that must stay in one folder:
+The zip holds three programs and a `fonts` folder. Keep them all in one folder:
 
-| Program | What it is |
+| In the zip | What it is |
 |---|---|
 | `clippingpro` | The command line |
 | `clippingpro-mcp` | The MCP server your AI app talks to (stdio) |
 | `nandi-device` | The worker that runs the engine; started for you |
+| `fonts/` | The faces captions and titles are drawn in (114 open-licence fonts; see `fonts/FONTS.md`). Without it, text is drawn in your Mac's own fonts and `clippingpro doctor` says `fonts_missing` |
 
 ## Set up on a Mac
 
